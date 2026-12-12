@@ -1,7 +1,12 @@
 # Suyash Ekhande
 
-[![Author Mode — a manuscript becoming a book](https://raw.githubusercontent.com/SuyashEkhande/author-mode/main/media/author-mode-banner.jpg)](https://github.com/SuyashEkhande/author-mode)
+## Pharma and clinical research projects
 
-**Author Mode** helps writers take a book from their own notes through revision and publication. Bring a page to Codex or Claude Code, or open the sample to see how a scene connects to the rest of a manuscript.
+| Project | What it does |
+|---|---|
+| [OpenFDA Semantic MCP](https://github.com/SuyashEkhande/OpenFDA-Semantic-MCP) | Gives AI assistants structured access to openFDA data. |
+| [ClinicalTrials.gov MCP](https://github.com/SuyashEkhande/Clinical-Trial-Gov-MCP) | Helps assistants search and explore registered clinical trials. |
+| [PubMed MCP Advanced](https://github.com/SuyashEkhande/Pubmed-MCP-Advanced) | Connects literature research workflows to PubMed and PubMed Central. |
+| [TrialTalk](https://github.com/SuyashEkhande/Trialtalk-Agentic-Clinical-Trial-Insights) | Explores clinical trial insights through an agent-based research workflow. |
 
-[Explore Author Mode](https://github.com/SuyashEkhande/author-mode) · [Try the book workspace](https://suyashekhande.github.io/author-mode/showcase/book.html#Blueprint) · [My website](https://suyashekhande.com)
+[My website](https://suyashekhande.com)
